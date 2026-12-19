@@ -7,3 +7,7 @@ def test_kilometres_to_miles():
 
 def test_celsius_to_fahrenheit():
     assert celsius_to_fahrenheit(20) == 68
+
+def test_pounds_to_kilograms():
+    assert pounds_to_kilograms(10) == 4.536
+    assert pounds_to_kilograms(2.5) == 1.134
