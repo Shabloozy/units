@@ -23,3 +23,13 @@ built, such as `2.0.7`.
 
 - The delivery team needs `pounds_to_kilograms`: a pound is 0.45359237 kilograms, rounded to three digits
   after the point like the others.
+
+## Pounds to kilograms
+
+`pounds_to_kilograms` converts pounds to kilograms, rounded to three decimal places.
+
+```python
+from units import pounds_to_kilograms
+
+pounds_to_kilograms(10)  # 4.536
+```
