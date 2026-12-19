@@ -1,5 +1,4 @@
-from units import celsius_to_fahrenheit, kilometres_to_miles
-
+from units import celsius_to_fahrenheit, kilometres_to_miles, pounds_to_kilograms
 
 def test_kilometres_to_miles():
     assert kilometres_to_miles(10) == 6.214
